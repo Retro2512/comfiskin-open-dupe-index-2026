@@ -18,7 +18,7 @@ If you want to search or compare any individual bottle live, use the free [Comfi
 | **Same-Bottle Flagship Tracker** | **50 global flagship products**, **1,747** country medians | The exact same 100 ml bottle of COSRX Advanced Snail 96 Mucin Power Essence varies **3.48x** across 58 countries ($12.24 in Nigeria to $42.60 in Argentina). |
 | **Retail Price Spread Observatory** | **65 countries**, **166,353** multi-store observations (3+ stores per bottle) | Globally, the median price gap from cheapest to priciest store in the *same country* for the *exact same bottle* is **33.6%**. In the US, it is **67.3%**. |
 | **Global INCI Formulation Census** | **3,634,333** catalog entries deduplicated to **1,298,736** distinct formulas across **42 categories** | **71.2%** of formulas contain fragrance, **79.6%** contain fungal acne triggers, **47.0%** contain pore cloggers, and **11.96%** of 13,302 products marketed as fragrance-free, unscented, or sensitive still contain essential oils. |
-| **Verified Dupe Index v2** | **151** verified pairs across **12 markets** (all `>= 82%` formula match, same size, same market) | **35.2% median savings** across all 151 pairs, with live side-by-side ingredient comparisons returning HTTP 200 for every single row. |
+| **Verified Dupe Index v2** | **149** verified pairs across **12 markets** (all `>= 82%` formula match, same size, same market) | **34.9% median savings** across all 149 pairs, with live side-by-side ingredient comparisons returning HTTP 200 for every single row. |
 | **Conglomerate Twins** | **8** confirmed luxury-vs-sister pairs under the same parent company | **34.4% median savings** between prestige bottles and near-identical sister-brand formulas owned by L'Oréal, Puig, Estée Lauder Companies, and LVMH (up to **98% match** and **55.4% savings**). |
 
 ---
@@ -118,7 +118,7 @@ Deduplicated from **3,634,333 active catalog entries** down to **1,298,736 disti
 
 **Files:** [`conglomerate-twins-2026.csv`](conglomerate-twins-2026.csv) · [`verified-dupe-index-v2-2026.csv`](verified-dupe-index-v2-2026.csv)
 
-Every row in both files matches two distinct brands in the **exact same market, format, and metric size**, scores **82% or higher** on ComfiSkin's full-formula similarity engine, and links directly to a live side-by-side ingredient breakdown on `comfi.skin` (151 of 151 URLs verified HTTP 200 on 28 December 2026).
+Every row in both files matches two distinct brands in the **exact same market, format, and metric size**, scores **82% or higher** on ComfiSkin's full-formula similarity engine, and links directly to a live side-by-side ingredient breakdown on `comfi.skin` (149 of 149 URLs verified HTTP 200 on 28 December 2026).
 
 ### Same parent company, near-identical formula, very different price tag
 
@@ -141,7 +141,7 @@ In eight confirmed pairs, the exact same beauty conglomerate owns both the luxur
 
 ![The biggest savings at 85% formula match or higher](charts/top-verified-skincare-dupes-2026.svg)
 
-Across all **151 verified pairs** in [`verified-dupe-index-v2-2026.csv`](verified-dupe-index-v2-2026.csv) (**121 pairs at 85%+ match**), the median price reduction is **35.2%**, including:
+Across all **149 verified pairs** in [`verified-dupe-index-v2-2026.csv`](verified-dupe-index-v2-2026.csv) (**119 pairs at 85%+ match**), the median price reduction is **34.9%**, including:
 
 - **Armani Beauty** Vertigo Lift Mascara ($38.60) vs **Maybelline New York** Colossal Bubble Mascara ($12.05) in AU: **99% match**, 10/10 top ingredients, **68.8% less** ([compare](https://comfi.skin/p/p_e14f1be5b6dccf86947c1280e27cf3ef?vs=p_67c33e077a57a1d3dc16ed742a7ef905))
 - **Medik8** Hydr8 B5 Liquid Rehydration Serum ($63.07) vs **Beauty Glam** Hyaluronic Boost Serum ($16.02) in DE: **90% match**, 10/10 top ingredients, **74.6% less** ([compare](https://comfi.skin/p/p_47cbe422c8520def1e6223643f7f4c22?vs=p_89c9fb897ed258263930edf460bf7853))
@@ -162,7 +162,7 @@ Start with [`summary-stats-2026.json`](summary-stats-2026.json) for machine-read
 | [`retail-price-spread-observatory-2026.csv`](retail-price-spread-observatory-2026.csv) | 548 | Within-country price spread across 3+ retailers selling the exact same product and metric size, globally and by country and category. |
 | [`global-inci-formulation-census-2026.csv`](global-inci-formulation-census-2026.csv) | 43 | Ingredient flag prevalence and median ingredient counts across 1,298,736 distinct formulas globally and across 42 categories. |
 | [`top-ingredients-prevalence-2026.csv`](top-ingredients-prevalence-2026.csv) | 100 | The 100 most common cosmetic ingredients per 1,000 distinct formulas, with breakdowns for serums, moisturizers, cleansers, and sunscreens. |
-| [`verified-dupe-index-v2-2026.csv`](verified-dupe-index-v2-2026.csv) | 151 | Verified cross-brand matches (`>= 82%` similarity, same size and market) with observed prices, parent company mapping, and live comparison URLs. |
+| [`verified-dupe-index-v2-2026.csv`](verified-dupe-index-v2-2026.csv) | 149 | Verified cross-brand matches (`>= 82%` similarity, same size and market) with observed prices, parent company mapping, and live comparison URLs. |
 | [`conglomerate-twins-2026.csv`](conglomerate-twins-2026.csv) | 8 | Confirmed prestige-vs-sister-brand formula matches owned by the same parent conglomerate. |
 | [`summary-stats-2026.json`](summary-stats-2026.json) | 1 | Complete machine-readable summary, FX table, and SHA-256 checksums. |
 | `charts/*.svg` | 5 | Publication-ready vector charts derived directly from the CSVs. |

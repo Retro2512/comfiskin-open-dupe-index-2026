@@ -5,31 +5,31 @@
   "files": {
     "global-inci-formulation-census-2026.csv": {
       "rows": 43,
-      "sha256": "6c58b63e0e9589b3f684716053699ea59b482496991d061c4195a8cf1cc20333"
+      "sha256": "7f78dbe8754371bb482f10823a33f957df2ef264f7742467f5a09b4baf18c4e7"
     },
     "top-ingredients-prevalence-2026.csv": {
       "rows": 100,
-      "sha256": "afc1e75dd9b953c45454b8c534af90dcfdae458f4161e20f4c602064b08861bd"
+      "sha256": "b30da3f6fc1e07d2f254def4fbcc9aa88d0b0f8a94de5672eac0c889e0e06745"
     },
     "global-beauty-price-atlas-2026.csv": {
       "rows": 109,
-      "sha256": "762d09310559e633ad71ac3ca2f2d14d3768f9cdddf03f6142afc89cd8e89889"
+      "sha256": "5afd76e93b69ed9a1ddeaf694813daecd8a7cc7f67c1840b9e88afa9ab022022"
     },
     "retail-price-spread-observatory-2026.csv": {
       "rows": 548,
-      "sha256": "df4df3b70808830e00d6bab5d80fbbd82b415cff5ff8ee5de5f78c22b03d6913"
+      "sha256": "608cd2f001762611fca1b963b0066693bebcbc7b30e5317cc9c092e71f226c67"
     },
     "same-bottle-country-examples-2026.csv": {
       "rows": 1747,
-      "sha256": "c15edd2c77d48729346ea868100324d682601a615d06660ece53862462f5b49f"
+      "sha256": "4c2f4768a776b70405555ae41afd75941e1cc03fe139df462dec82e465215a5c"
     },
     "verified-dupe-index-v2-2026.csv": {
-      "rows": 151,
-      "sha256": "ade106dc986d897bb056b3b0f02dbd5477e1219e1306db1d5d7ca1eda23f653a"
+      "rows": 149,
+      "sha256": "47fce7cd7cef8cd03cb9f8ff9a3325e685edadc9e818f6e268f77e09c1df8145"
     },
     "conglomerate-twins-2026.csv": {
       "rows": 8,
-      "sha256": "46094d4da53f7d02e388dd74aa337437456bd80c844856c6c6b5d8fa72398ad1"
+      "sha256": "fa58f53caa53139c529ff4a748404a171d977bd48fb53ebf2142845c666e9e46"
     }
   },
   "global-inci-formulation-census": [
@@ -3231,9 +3231,9 @@
   "minimum_similarity_pct": 82,
   "verified_markets_n": 12,
   "parent_company_known_both_n": 40,
-  "verified_pairs_n": 151,
+  "verified_pairs_n": 149,
   "twins_n": 8,
-  "verified_85_n": 121,
+  "verified_85_n": 119,
   "comparison_check_date": "2026-12-28",
-  "median_savings_pct": 35.17
+  "median_savings_pct": 34.94
 }
