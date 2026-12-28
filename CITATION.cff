@@ -1,18 +1,10 @@
 cff-version: 1.2.0
-message: "Please cite the dataset and link to the source index."
+message: "Cite ComfiSkin, Global Skincare & Beauty Data Pack 2.0, 28 December 2026."
 type: dataset
-title: "ComfiSkin Open Dupe Index: US cosmetic price pairs, 2026"
+title: "ComfiSkin Global Skincare & Beauty Data Pack"
 authors:
   - name: ComfiSkin
     website: https://comfi.skin/
-version: 1.0.0
-date-released: "2026-12-24"
-url: https://comfi.skin/dupe-index/
+version: 2.0.0
+date-released: "2026-12-28"
 license: CC-BY-4.0
-abstract: "A snapshot of 28 paired US beauty product prices, with dates, store names, ingredient-list similarity ratings, and dollar and percentage differences."
-keywords:
-  - skincare
-  - cosmetics
-  - consumer prices
-  - ingredient similarity
-  - price dispersion
